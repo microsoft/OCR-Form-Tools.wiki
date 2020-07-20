@@ -5,7 +5,7 @@ Welcome to the OCR-Form-Tools wiki! We will share introduction of features, FAQs
 Sharing project feature is available only between users who have access to same blob container.
 In order to share your project, please follow easy step described below:
 
-1. Open a project in the FoTT, after the project is open click on more 'Additional Actions' icon.
+1. Open a project in the FoTT, after the project is open click on 'Additional Actions' icon.
 
 <img width="1125" alt="Screen Shot 2020-07-20 at 11 53 47 AM" src="https://user-images.githubusercontent.com/64093224/87975682-c8b2b100-ca80-11ea-929a-3eb896570dea.png">
  
