@@ -1,9 +1,9 @@
 When creating a new project, you must choose to generate a new security token or specify an existing FoTT security token. Security tokens are used for encryption of your project's protected information and required to open it.
 
-Your project's security token is identified by it's unique name. You can view your project's security token's name by going to Project Settings
+Your project's security token is identified by it's unique name. You can view your project's security token's name by going to Project Settings:
 [[images/Project Settings Token Name.png]]
 
-You can view all of your security tokens by going to Application Settings
+You can view all of your security tokens by going to Application Settings:
 [[images/Application Settings Token.png]]
 
 
