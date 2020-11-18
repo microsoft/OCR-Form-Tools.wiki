@@ -6,9 +6,8 @@ A real world scenario is: you need to process two type of documents, one is invo
 
 ```Analyze incoming form and process them based on different forms:  
 ```Loop thru incoming form document 
-```For each doc, call Analyze() on the composed model 
-```GetAnalyze result.  
-```Get the docType field of the analzye result 
+```For each doc, call Analyze() on the "Composed" model 
+```GetAnalyze result, and retrieve the docType field of the analyze result 
 ```If the docType Field contains “Invoice”, then do Invoice-related processing 
 ```If the docType Field contains “Expense" , do expense-related processing 
 ```End of loop 
