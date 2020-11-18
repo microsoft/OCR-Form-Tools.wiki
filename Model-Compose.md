@@ -4,16 +4,21 @@ Model compose allows you to compose a new model from multiple existing models. A
 
 # Steps to create a composed model
 1. Go to the Model Compose page  
-[[images/Model Compose Page.png]]
+[[images/Model Compose Page.png]] 
+ 
 2. Optionally load more pages of models by clicking the Load next page button at the bottom of the list of models  
-[[images/Load Next Page.png]]
-2. Select multiple models you want to compose into a new model  
-[[images/Select Multiple Models.png]]
-3. Click the compose button at the top-left of the page  
+[[images/Load Next Page.png]]  
+
+3. Select multiple models you want to compose into a new model  
+[[images/Select Multiple Models.png]]  
+
+4. Click the compose button at the top-left of the page  
 [[images/Click Compose.png]]
-4. Review the model composition and optionally give the new composed model a name  
-[[images/Model Compose Confirmation.png]]
-5. Click the compose button on the review view  
+  
+5. Review the model composition and optionally give the new composed model a name  
+[[images/Model Compose Confirmation.png]]  
+
+6. Click the compose button on the review view  
 [[images/Click Compose On Compose View.png]]
 
 # Additional details
