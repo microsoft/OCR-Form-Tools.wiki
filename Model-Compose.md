@@ -17,7 +17,7 @@ Model compose allows you to compose a new model from multiple existing models. A
 [[images/Click Compose On Compose View.png]]
 
 # Additional details
-The list of models are initially sorted by their IDs. Loading additional pages of models always appends the next page a models by ID. You can sort and search the currently loaded models by clicking the list headers (e.g. Model name) and using the search bar, but only the currently loaded models are sorted and searched. 
+The list of models are initially sorted by their IDs. Loading additional pages of models always appends the next page of models by ID. You can sort and search the currently loaded models by clicking the list headers (e.g. Model name) and using the search bar, but only the currently loaded models are sorted and searched. 
 
 All composed models have a compose icon to the left of their ID in the list of models, so you can distinguish composed models from your other models   
 [[images/Compose Icon.png]]
