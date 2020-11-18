@@ -22,12 +22,12 @@ Model compose allows you to compose a new model from multiple existing models. A
 [[images/Click Compose On Compose View.png]]
 
 # Additional details
-The list of models are initially sorted by their IDs. Loading additional pages of models always appends the next page of models by ID. You can sort and search the currently loaded models by clicking the list headers (e.g. Model name) and using the search bar, but only the currently loaded models are sorted and searched. 
+* The list of models are initially sorted by their IDs. Loading additional pages of models always appends the next page of models by ID. You can sort and search the currently loaded models by clicking the list headers (e.g. Model name) and using the search bar, but only the currently loaded models are sorted and searched. 
 
-All composed models have a compose icon to the left of their ID in the list of models, so you can distinguish composed models from your other models   
+* All composed models have a compose icon to the left of their ID in the list of models, so you can distinguish composed models from your other models   
 [[images/Compose Icon.png]]
 
-You can view the models that make up a composed model's composition by double clicking a composed model from the list of models  
+* You can view the models that make up a composed model's composition by double clicking a composed model from the list of models  
 [[images/Composed Model Info.png]]
 
-You can identify which model was used in analysis, out of the models that make up a composed model, by viewing the model ID in the analysis results
+* You can identify which model was used in analysis, out of the models that make up a composed model, by viewing the model ID in the analysis results
