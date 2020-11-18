@@ -1,6 +1,17 @@
 # How model compose works?
 
-Model compose allows you to compose a new model from multiple existing models. All existing models used to compose a new model remain unaffected by composing. When analyzing with a composed model, the composed model will choose which model to analyze with out of the models that make up its composition.
+Model compose allows you to compose a new model from multiple existing models. All existing models used to compose a new model remain unaffected by composing. When analyzing with a composed model, the composed model will choose the most appropriate model to analyze the incoming document.
+
+A real world scenario is: you need to process two type of documents, one is invoice, the other is expense report, you've train 2 individual models with respective training files. You name them "Invoice" and "Expense".  Now you have thousands of documents to process,  how can you classify with document should go with which model?  Model Compose feature can help you, you could compose these 2 models into one model, called "Composed", and run the following process:
+
+```Analyze incoming form and process them based on different forms:  
+```Loop thru incoming form document 
+```For each doc, call Analyze() on the composed model 
+```GetAnalyze result.  
+```Get the docType field of the analzye result 
+```If the docType Field contains “Invoice”, then do Invoice-related processing 
+```If the docType Field contains “Expense" , do expense-related processing 
+```End of loop 
 
 # Steps to create a composed model
 1. Go to the Model Compose page  
