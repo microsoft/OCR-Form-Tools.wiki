@@ -1,6 +1,6 @@
 Model compose allows you to compose a new model from multiple existing models. All existing models used to compose a new model remain unaffected by composing. When analyzing with a composed model, the composed model will choose which model to analyze with out of the models that make up its composition.
 
-To create a composed model:
+**To create a composed model:**
 1. Go to the Model Compose page
 2. Optionally load more pages of models by clicking the Load next page button at the bottom of the list of models
 2. Select multiple models you want to compose into a new model
