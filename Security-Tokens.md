@@ -8,6 +8,6 @@ You can view all of your security tokens by going to Application Settings:
 [[images/Application Settings Token.png]]
 
 # Additional details
-Security tokens are stored in your browser's local storage. You should manually save security tokens to another storage (e.g. a .txt file on your local file system) before clearing your browser's cache. Otherwise, you'll lose your security tokens and won't be able to open your projects. After clearing your browser's cache, you'll then need to manually re-add the saved security tokens through Application Settings
+* Security tokens are stored in your browser's local storage. You should manually save security tokens to another storage (e.g. a .txt file on your local file system) before clearing your browser's cache. Otherwise, you'll lose your security tokens and won't be able to open your projects. After clearing your browser's cache, you'll then need to manually re-add the saved security tokens through Application Settings
 
-In order to open an existing project that was created using another browser, it's security token must first be added to the new browser. [FoTT's project sharing feature](https://github.com/microsoft/OCR-Form-Tools/wiki#sharing-a-project) adds the shared project's security token to the new browser for you automatically and is the recommended way to share project's across browsers.
+* In order to open an existing project that was created using another browser, it's security token must first be added to the new browser. [FoTT's project sharing feature](https://github.com/microsoft/OCR-Form-Tools/wiki#sharing-a-project) adds the shared project's security token to the new browser for you automatically and is the recommended way to share project's across browsers.
