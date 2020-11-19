@@ -6,7 +6,7 @@ Model compose allows you to compose a new model from multiple existing models. A
 You need to process two types of form documents.  One type is invoices; the other type is expense reports.  Given that you've trained two individual models for each of the document types.  You name them "Invoice" and "Expense".  Now, when you have thousands of documents of both types to process, how can you classify which document should go with which model? Then, Model Composing can help you. You could compose these two models into one model, called "Composed", and run the following process:
 
 ```
-Analyze incoming documents and process them based on the different types of documents:  
+Analyze incoming documents and process them based on the different types:  
 Loop through incoming documents 
 For each document, call Analyze() on the "Composed" model 
 Get analysis result, and retrieve the docType field of the analysis result 
