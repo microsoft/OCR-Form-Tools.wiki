@@ -41,8 +41,8 @@ On the receiving side.
 
  
 
-#Other Topics:
-[Human In The Loop](https://github.com/microsoft/OCR-Form-Tools/wiki/Human-In-The-Loop)
-[Model Compose](https://github.com/microsoft/OCR-Form-Tools/wiki/Model-Compose)
-[Security Tokens](https://github.com/microsoft/OCR-Form-Tools/wiki/Security-Tokens)
+# Other Topics:
+## [Human In The Loop](https://github.com/microsoft/OCR-Form-Tools/wiki/Human-In-The-Loop)
+## [Model Compose](https://github.com/microsoft/OCR-Form-Tools/wiki/Model-Compose)
+## [Security Tokens](https://github.com/microsoft/OCR-Form-Tools/wiki/Security-Tokens)
 
