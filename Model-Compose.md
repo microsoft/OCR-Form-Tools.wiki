@@ -2,13 +2,14 @@
 
 Model compose allows you to compose a new model from multiple existing models. All existing models used to compose a new model remain unaffected by composing. When analyzing with a composed model, the composed model will choose the most appropriate model to analyze the incoming document.
 
-A real world scenario is: you need to process two type of documents, one is invoice, the other is expense report, you've train 2 individual models with respective training files. You name them "Invoice" and "Expense".  Now you have thousands of documents to process,  how can you classify with document should go with which model?  Model Compose feature can help you, you could compose these 2 models into one model, called "Composed", and run the following process:
+# Real world scenario
+You need to process two types of form documents.  One type is invoices; the other type is expense reports.  Given that you've trained two individual models for each of the document types.  You name them "Invoice" and "Expense".  Now, when you have thousands of both types of documents to process, how can you classify which document should go with which model? Then, Model Composing can help you. You could compose these two models into one model, called "Composed", and run the following process:
 
 ```
-Analyze incoming form and process them based on different forms:  
-Loop thru incoming form document 
-For each doc, call Analyze() on the "Composed" model 
-GetAnalyze result, and retrieve the docType field of the analyze result 
+Analyze incoming documents and process them based on the different types of documents:  
+Loop through incoming documents 
+For each document, call Analyze() on the "Composed" model 
+Get analysis result, and retrieve the docType field of the analysis result 
 If the docType Field contains “Invoice”, then do Invoice-related processing 
 If the docType Field contains “Expense" , do expense-related processing 
 End of loop 
