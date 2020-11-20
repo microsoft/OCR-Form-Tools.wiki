@@ -27,6 +27,6 @@ Project Sharing helps you easily share existing projects with other users and op
 
 
 # Additional details
-* The Share Project feature automates creating the shared project's security for the receiver of the project. If the project receiver already has a security token with the same name and a different value than the shared project's security token, then FoTT displays a notification that the project can't be opened  
+* The Share Project feature automates creating the shared project's security for the receiver of the project. If the project receiver already has a security token with the same name and a different value than the shared project's security token, then FoTT displays a notification stating the project can't be opened.  
 [[images/project token name already exists.png]]  
 To resolve this and open the shared project, you'll need to reconfigure your security tokens to resolve the name conflict.
