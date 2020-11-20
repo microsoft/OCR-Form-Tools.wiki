@@ -6,10 +6,10 @@ Project Sharing helps you easily share existing projects with other users and op
 1. Open the project you want to share from your recent projects  
 [[images/Open Recent Project.png]]  
 
-2. Copy and send the project's connection's SAS URI through the Connections page  
+2. Copy the project's connection's SAS URI through the Connections page and send it who you want to share the project with  
 [[images/Copy Project SAS URI.png]]  
 
-3. Copy and send the project's token by clicking the Share Project button on the right side of FoTT's title bar  
+3. Copy the project's token by clicking the Share Project button on the right side of FoTT's title bar and send it who you want to share the project with  
 [[images/Copy Project Token.png]]  
 
 ## Receiver's steps:
