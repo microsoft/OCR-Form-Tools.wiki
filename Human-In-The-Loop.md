@@ -19,8 +19,8 @@ When you have a lot of documents to label, and analyze a lot of testing files to
 
 ### Scenario 2: Auto-label current document
 
-1. Upload lots of training documents into your Azure blob storage,  train a model with 5 labeled documents. 
-2. Click auto-label, FoTT will automatically pick up other files in the blob storage and analyze them,  then return the analyze results as label files.
+1. Upload lots of documents into your Azure blob storage,  train a model with at least 5 labeled documents. 
+2. Click auto-label, FoTT will automatically pick up other files in the blob storage and analyze them,  then return the analyze results as label files. (note: there will be cost associated with using Form Recognizer Analyze API, please be aware). 
 ![image](https://user-images.githubusercontent.com/73208113/99234163-25578a00-282f-11eb-915a-9222024c46c6.png) 
 3. Users can revise the labels of those files if necessary,  notice the icons of the document are changed, indicating it’s been revised and ready to be used for training.
 ![image](https://user-images.githubusercontent.com/73208113/99234826-03123c00-2830-11eb-9262-94d72809f9c6.png)
